@@ -1,23 +1,18 @@
 import "./App.css";
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 
 import Home from "./pages/Home";
 import Shop from "./pages/Shop";
 
 function App() {
   return (
-    <BrowserRouter>
-
+    <HashRouter>
       <Routes>
-
         <Route path="/" element={<Home />} />
-
         <Route path="/shop" element={<Shop />} />
-
       </Routes>
-
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
